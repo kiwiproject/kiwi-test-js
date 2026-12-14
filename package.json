@@ -50,7 +50,7 @@
     }
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
+    "@babel/core": "8.1.5",
     "semantic-release": "25.0.9",
     "@babel/preset-env": "8.0.7",
     "@babel/preset-typescript": "8.0.7",
@@ -63,9 +63,9 @@
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.14.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.72.2",
+    "typescript-eslint": "8.73.0",
     "@types/express": "5.0.6",
     "apache-arrow": "21.2.0"
   }
